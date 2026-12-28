@@ -10,6 +10,7 @@ Jogo de plataforma 2D feito na Godot Engine, onde você precisa atravessar a flo
 - **Espaço**: pular
 
 Fase 1: Passe pelos obstáculos e encontre os seus amigos.
+
 Fase 2: Desvie das Red Faces e dos outros perigos da floresta. Se encostar neles, você volta para o início da fase. Chegue até a placa de saída antes que o tempo acabe para escapar da floresta.
 
 ## ▶️ Como rodar
