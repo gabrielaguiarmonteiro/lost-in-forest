@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cll5finae55ea"]
+
+[ext_resource type="Texture2D" uid="uid://d3bibre8x01wd" path="res://Artes/Placa Chegada.png" id="1_vnsmf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kgh6r"]
+size = Vector2(154, 21)
+
+[node name="Placa" type="Area2D" unique_id=1976432471]
+
+[node name="Imagem Placa" type="Sprite2D" parent="." unique_id=1730325880]
+position = Vector2(-165.25, 34.999992)
+scale = Vector2(0.51181686, 0.44444442)
+texture = ExtResource("1_vnsmf")
+
+[node name="Colisao" type="CollisionShape2D" parent="." unique_id=1804550900]
+position = Vector2(-205, 107.5)
+shape = SubResource("RectangleShape2D_kgh6r")

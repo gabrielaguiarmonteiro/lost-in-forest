@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://cp0khaupmuhol"]
+
+[ext_resource type="Script" uid="uid://s8k8s3ou1qh5" path="res://Cenas/red_faces.gd" id="1_1psh7"]
+[ext_resource type="Texture2D" uid="uid://c2dsiq4yyiepj" path="res://Artes/RedFace.png" id="1_nbccf"]
+[ext_resource type="AudioStream" uid="uid://cf6tfsye3tbqh" path="res://Audios/Som Teleporte.mp3" id="3_3onxd"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kgh6r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_nbccf")
+}],
+"loop": 1,
+"name": &"RedFace",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_l8bk6"]
+radius = 8.0
+
+[node name="RedFaces" type="Area2D" unique_id=1736583348]
+script = ExtResource("1_1psh7")
+
+[node name="Animacao" type="AnimatedSprite2D" parent="." unique_id=478350220]
+position = Vector2(-162.5, 45)
+scale = Vector2(0.089869276, 0.073529415)
+sprite_frames = SubResource("SpriteFrames_kgh6r")
+animation = &"RedFace"
+
+[node name="Colisao" type="CollisionShape2D" parent="." unique_id=1367285360]
+position = Vector2(-163, 46)
+shape = SubResource("CircleShape2D_l8bk6")
+
+[node name="Som Teleporte" type="AudioStreamPlayer2D" parent="." unique_id=979983301]
+stream = ExtResource("3_3onxd")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

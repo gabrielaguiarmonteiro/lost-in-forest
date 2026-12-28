@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://c6cuixm6b6l33"]
+
+[ext_resource type="Script" uid="uid://bljwa5vxf1m2o" path="res://Cenas/tela_final.gd" id="1_j18o4"]
+[ext_resource type="FontFile" uid="uid://dlfw4y7oh5c3i" path="res://Artes/Fonte.ttf" id="1_mqjpx"]
+[ext_resource type="Texture2D" uid="uid://be82tuykslq6m" path="res://Artes/Fundo Preto.jpg" id="1_q0rai"]
+[ext_resource type="AudioStream" uid="uid://6udyqs4fdehw" path="res://Audios/Som Vitória.mp3" id="4_1flqa"]
+[ext_resource type="AudioStream" uid="uid://dn4o07cut3r54" path="res://Audios/Som Derrota.mp3" id="5_pfpch"]
+
+[node name="Tela Final" type="Control" unique_id=1024549237]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_j18o4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=551759050]
+position = Vector2(576.50006, 324.5)
+scale = Vector2(0.8188922, 0.8450521)
+texture = ExtResource("1_q0rai")
+
+[node name="Mensagem Final" type="Label" parent="." unique_id=1637239540]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -424.0
+offset_top = 150.0
+offset_right = 424.0
+offset_bottom = 189.0
+grow_horizontal = 2
+theme_override_colors/font_color = Color(0, 0.5019608, 0, 1)
+theme_override_fonts/font = ExtResource("1_mqjpx")
+theme_override_font_sizes/font_size = 30
+text = "VITÓRIA! VOCÊ ESCAPOU A TEMPO."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Botão Menu" type="Button" parent="." unique_id=1670670396]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -28.5
+offset_top = -15.5
+offset_right = 28.5
+offset_bottom = 15.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("1_mqjpx")
+theme_override_font_sizes/font_size = 25
+text = "VOLTAR PARA O MENU"
+
+[node name="Som Vitoria" type="AudioStreamPlayer2D" parent="." unique_id=1448019276]
+stream = ExtResource("4_1flqa")
+
+[node name="Som Derrota" type="AudioStreamPlayer2D" parent="." unique_id=1013069579]
+stream = ExtResource("5_pfpch")
+
+[connection signal="pressed" from="Botão Menu" to="." method="_on_botão_menu_pressed"]

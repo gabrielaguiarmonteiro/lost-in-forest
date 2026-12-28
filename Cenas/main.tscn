@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://0kpq7hjolc6h"]
+
+[ext_resource type="Script" uid="uid://dv6gsncopupxd" path="res://Cenas/main.gd" id="1_ruij7"]
+[ext_resource type="PackedScene" uid="uid://do4ybkrg4wfyd" path="res://Cenas/tela_menu.tscn" id="1_x3hk2"]
+[ext_resource type="PackedScene" uid="uid://c6cuixm6b6l33" path="res://Cenas/tela_final.tscn" id="2_74bqr"]
+[ext_resource type="PackedScene" uid="uid://dsur2d4axqdyq" path="res://Cenas/fase_1.tscn" id="3_lb8y5"]
+[ext_resource type="PackedScene" uid="uid://bpcp0ibmgj6jh" path="res://Cenas/fase_2.tscn" id="4_qns0q"]
+[ext_resource type="FontFile" uid="uid://dlfw4y7oh5c3i" path="res://Artes/Fonte.ttf" id="5_ja1os"]
+[ext_resource type="PackedScene" uid="uid://fslewcav6rsq" path="res://Cenas/patrick.tscn" id="6_x6di6"]
+[ext_resource type="AudioStream" uid="uid://cuddwrulwobqa" path="res://Audios/Som Jogo.mp3" id="7_n00j1"]
+
+[node name="Main" type="Node" unique_id=223595230]
+script = ExtResource("1_ruij7")
+
+[node name="Tela Menu" parent="." unique_id=590164540 instance=ExtResource("1_x3hk2")]
+
+[node name="Tela Final" parent="." unique_id=1024549237 instance=ExtResource("2_74bqr")]
+
+[node name="Fase1" parent="." unique_id=1257301760 instance=ExtResource("3_lb8y5")]
+
+[node name="Fase2" parent="." unique_id=1634666852 instance=ExtResource("4_qns0q")]
+
+[node name="Patrick" parent="." unique_id=76870837 instance=ExtResource("6_x6di6")]
+position = Vector2(25, 518)
+
+[node name="Tempo" type="Timer" parent="." unique_id=399167046]
+wait_time = 120.0
+
+[node name="Mostra Tempo" type="Label" parent="." unique_id=376682392]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -93.5
+offset_right = 93.5
+offset_bottom = 23.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("5_ja1os")
+theme_override_font_sizes/font_size = 30
+text = "TEMPO RESTANTE: 03:00"
+
+[node name="Som Jogo" type="AudioStreamPlayer2D" parent="." unique_id=352508545]
+position = Vector2(47, 87)
+stream = ExtResource("7_n00j1")
+
+[connection signal="timeout" from="Tempo" to="." method="_on_tempo_timeout"]
+[connection signal="finished" from="Som Jogo" to="." method="_on_som_jogo_finished"]

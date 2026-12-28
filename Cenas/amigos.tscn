@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://spkr5yu3hn6h"]
+
+[ext_resource type="Texture2D" uid="uid://ddswg3sjify5y" path="res://Artes/Amigos.png" id="1_4okwm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kgh6r"]
+size = Vector2(269, 2)
+
+[node name="Amigos" type="Area2D" unique_id=2038458106]
+
+[node name="Imagem Amigos" type="Sprite2D" parent="." unique_id=664491159]
+position = Vector2(-1, -6)
+texture = ExtResource("1_4okwm")
+
+[node name="Colisao" type="CollisionShape2D" parent="." unique_id=1264811467]
+position = Vector2(-6, 47)
+shape = SubResource("RectangleShape2D_kgh6r")

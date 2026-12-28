@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dn4o07cut3r54"
+path="res://.godot/imported/Som Derrota.mp3-4ff150089ad38eaf5b43e1de183d1004.mp3str"
+
+[deps]
+
+source_file="res://Audios/Som Derrota.mp3"
+dest_files=["res://.godot/imported/Som Derrota.mp3-4ff150089ad38eaf5b43e1de183d1004.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
